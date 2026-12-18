@@ -26,11 +26,11 @@ I lead [**p10node OSS**](https://github.com/p10node), an open-source non-profit 
 | **Network**<br><sub>words that travel far and stay private</sub> | what is said today cannot be opened by whoever recorded it, decades later | psh<br><sub>written, not yet public</sub> |
 | **Archive**<br><sub>knowledge that explains itself</sub> | there is a way back | <a href="https://github.com/p10node/tree-of-science"><img src="https://raw.githubusercontent.com/p10node/.github/main/images/projects/tree-of-science.svg" alt="tree-of-science: live"></a> <a href="https://github.com/p10node/scene"><img src="https://raw.githubusercontent.com/p10node/.github/main/images/projects/scene.svg" alt="scene: live"></a> <a href="https://github.com/p10node/qcpa"><img src="https://raw.githubusercontent.com/p10node/.github/main/images/projects/qcpa.svg" alt="qcpa: research"></a><br>apparatus<br><sub>written, not yet public</sub> |
 
-**Ledger**, AI you can see, understand and refuse, has nothing built yet. Neither has **Floor**, keeping a planet. Both have pieces that [can be built now](https://p10node.org/roadmap/). If one of them is yours to build, write to me.
+**Ledger**, AI you can see, understand and refuse, has nothing built yet. Neither has **Floor**, keeping a planet. Both have pieces that [can be built now](https://p10node.org/roadmap/). If one of them is yours to build, write to us.
 
 For what I make in the open, I promise this. What I have opened will never be closed again. I track no one. I hold on to no one who wants to leave. What I make, you can take with you, change, replace and switch off. An AI I make will write down what it did and why, and you can read that ledger. I tell the truth about what is done, what is half done, and what I do not know yet.
 
-### Reach me for open source
+### Reach p10node OSS
 
 [oss@p10node.org](mailto:oss@p10node.org) · [p10node.org](https://p10node.org), or [open an issue](https://github.com/search?q=org%3Ap10node+is%3Aissue+is%3Aopen&type=issues) on the project.
 
