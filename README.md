@@ -8,6 +8,10 @@
     <td width="33%" valign="top"><a href="https://whiboard.com"><img src="images/services/whiboard.svg" width="40" height="40" alt=""></a><br><a href="https://whiboard.com"><b>Whiboard</b></a><br>The AI whiteboard. Describe an idea and it draws the plan, the steps and the shapes that explain it. Then shape it with your team, and keep the file.<br><sub>Free plan, no card needed.</sub></td>
     <td width="33%" valign="top"><a href="https://app.p10node.com/croptext/"><img src="images/services/croptext.svg" width="40" height="40" alt=""></a><br><a href="https://app.p10node.com/croptext/"><b>CropText</b></a><br>Screen to text on macOS. Press <kbd>⌘⇧2</kbd>, drag over anything, and the text is on your clipboard. Read on your Mac; nothing leaves it.<br><sub>One purchase, no subscription. <a href="https://apps.apple.com/us/app/croptext/id6809633239?mt=12">Mac App Store</a></sub></td>
   </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://patchtoday.dev"><img src="images/services/patchtoday.svg" width="40" height="40" alt=""></a><br><a href="https://patchtoday.dev"><b>Patch Today</b></a><br>The CVEs to patch today, with the evidence. Check your lockfiles and servers against them.<br><sub>Free to read, paid for API volume.</sub></td>
+    <td width="33%" valign="top"><a href="https://envfront.app"><img src="images/services/envfront.svg" width="40" height="40" alt=""></a><br><a href="https://envfront.app"><b>envfront</b></a><br>Change frontend env without a rebuild. Every release is signed with your key and checked in the browser.<br><sub>Free plan, same security as paid.</sub></td>
+  </tr>
 </table>
 
 ### What I build in the open
